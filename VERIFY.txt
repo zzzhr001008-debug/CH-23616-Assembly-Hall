@@ -1,0 +1,14 @@
+$ /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python-exit-code 1 Hall.blend -P verify.py 2>&1 | grep '^QA '
+QA Blender 5.3.0 objects 167 materials 16 external paths 0 | libraries 0
+QA DEFAULT ABC columns/row 7 Y(m) 0,6,12,18,24,30,36
+QA DEFAULT pitch 6.000 m | roof panels/side 6 | end walls & clerestories fixed | glazing head 8.830 m
+QA DEFAULT guard -6.000 m | bench edge -3.900 m | clear 2100 mm
+QA EDIT ABC columns/row 9 Y(m) 0,4.5,9,13.5,18,22.5,27,31.5,36
+QA EDIT pitch 4.500 m | roof panels/side 8 | end walls & clerestories fixed | glazing head 8.830 m
+QA EDIT guard -6.000 m | bench edge -4.200 m | clear 1800 mm
+QA cutaway and edited survey visibility PASS
+QA RESET ABC columns/row 7 Y(m) 0,6,12,18,24,30,36
+QA RESET pitch 6.000 m | roof panels/side 6 | end walls & clerestories fixed | glazing head 8.830 m
+QA RESET guard -6.000 m | bench edge -3.900 m | clear 2100 mm
+QA 01 Depth 480x300 4 spp | mean absolute RGBA difference 0.00000000 | max 0.00000000
+QA PASS
